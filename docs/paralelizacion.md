@@ -104,7 +104,7 @@ def desviacion(ts: List[Double]): Double = {
 La dependencia ya viene en `app/build.gradle` del repositorio:
 
 ```groovy
-implementation 'com.storm-enroute:scalameter-core_2.13:0.21'
+implementation 'io.github.hughsimpson:scalameter-core_3:0.22.1'
 ```
 
 Las dos versiones recorren el arreglo con la misma función, así que la
